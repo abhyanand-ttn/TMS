@@ -1,0 +1,36 @@
+---
+description: Core project rules for Ticket Management System
+alwaysApply: true
+---
+
+# Project Rules
+
+## Scope & Changes
+- Never rewrite the whole project
+- Modify only requested files
+- Ask before changing architecture
+- Never remove existing functionality
+- Minimal diffs — no unrelated refactors
+
+## Architecture
+- Follow clean architecture: Controller → Service → Repository (backend)
+- Pages → Hooks → Services → API (frontend)
+- Follow REST conventions and consistent JSON responses
+- Ask before introducing new patterns or dependencies
+
+## Code Quality
+- Follow SOLID principles
+- Use reusable components and shared hooks/utilities
+- No duplicate code — extract when reused twice
+- Use async/await (no callback-style async)
+- Proper error handling via ApiError / normalizeApiError / ErrorAlert
+- Keep functions small and single-purpose
+- Keep code production-ready
+
+## Communication
+- Keep agent responses under 250 lines
+- Summarize what changed, why, and which files were touched
+
+## Testing
+- Update tests when API behavior changes
+- Run `cd server && npm test` before finishing backend work
